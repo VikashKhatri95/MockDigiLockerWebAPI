@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "Hz4943iQGLZCQKdD2/BOl09QpYjr0Oo/OJ+GpkXyBDg=",
+  "Source": "MockDigiLockerAPI",
+  "BasePath": "_content/MockDigiLockerAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MockDigiLockerAPI", "MockDigiLockerAPI\MockDigiLockerAPI.csproj", "{7E18978F-9052-4EE5-B526-EF606509D4A4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7E18978F-9052-4EE5-B526-EF606509D4A4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7E18978F-9052-4EE5-B526-EF606509D4A4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7E18978F-9052-4EE5-B526-EF606509D4A4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7E18978F-9052-4EE5-B526-EF606509D4A4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E1E50F40-F0EF-4F99-A924-1E3DDC0C5954}
+	EndGlobalSection
+EndGlobal

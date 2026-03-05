@@ -1,0 +1,340 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\Vikash\\Development\\WEB API\\Digilocker API\\DigiLockerAPI\\MockDigiLockerAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7E18978F-9052-4EE5-B526-EF606509D4A4}|MockDigiLockerAPI\\MockDigiLockerAPI.csproj|g:\\vikash\\development\\web api\\digilocker api\\digilockerapi\\mockdigilockerapi\\mockdigilockerapi\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E18978F-9052-4EE5-B526-EF606509D4A4}|MockDigiLockerAPI\\MockDigiLockerAPI.csproj|solutionrelative:mockdigilockerapi\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E18978F-9052-4EE5-B526-EF606509D4A4}|MockDigiLockerAPI\\MockDigiLockerAPI.csproj|g:\\vikash\\development\\web api\\digilocker api\\digilockerapi\\mockdigilockerapi\\mockdigilockerapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E18978F-9052-4EE5-B526-EF606509D4A4}|MockDigiLockerAPI\\MockDigiLockerAPI.csproj|solutionrelative:mockdigilockerapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E18978F-9052-4EE5-B526-EF606509D4A4}|MockDigiLockerAPI\\MockDigiLockerAPI.csproj|g:\\vikash\\development\\web api\\digilocker api\\digilockerapi\\mockdigilockerapi\\mockdigilockerapi\\services\\digilockerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E18978F-9052-4EE5-B526-EF606509D4A4}|MockDigiLockerAPI\\MockDigiLockerAPI.csproj|solutionrelative:mockdigilockerapi\\services\\digilockerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E18978F-9052-4EE5-B526-EF606509D4A4}|MockDigiLockerAPI\\MockDigiLockerAPI.csproj|g:\\vikash\\development\\web api\\digilocker api\\digilockerapi\\mockdigilockerapi\\mockdigilockerapi\\interfaces\\idigilockerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E18978F-9052-4EE5-B526-EF606509D4A4}|MockDigiLockerAPI\\MockDigiLockerAPI.csproj|solutionrelative:mockdigilockerapi\\interfaces\\idigilockerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E18978F-9052-4EE5-B526-EF606509D4A4}|MockDigiLockerAPI\\MockDigiLockerAPI.csproj|g:\\vikash\\development\\web api\\digilocker api\\digilockerapi\\mockdigilockerapi\\mockdigilockerapi\\controllers\\digilockercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E18978F-9052-4EE5-B526-EF606509D4A4}|MockDigiLockerAPI\\MockDigiLockerAPI.csproj|solutionrelative:mockdigilockerapi\\controllers\\digilockercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E18978F-9052-4EE5-B526-EF606509D4A4}|MockDigiLockerAPI\\MockDigiLockerAPI.csproj|g:\\vikash\\development\\web api\\digilocker api\\digilockerapi\\mockdigilockerapi\\mockdigilockerapi\\dtos\\documentresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E18978F-9052-4EE5-B526-EF606509D4A4}|MockDigiLockerAPI\\MockDigiLockerAPI.csproj|solutionrelative:mockdigilockerapi\\dtos\\documentresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E18978F-9052-4EE5-B526-EF606509D4A4}|MockDigiLockerAPI\\MockDigiLockerAPI.csproj|g:\\vikash\\development\\web api\\digilocker api\\digilockerapi\\mockdigilockerapi\\mockdigilockerapi\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E18978F-9052-4EE5-B526-EF606509D4A4}|MockDigiLockerAPI\\MockDigiLockerAPI.csproj|solutionrelative:mockdigilockerapi\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E18978F-9052-4EE5-B526-EF606509D4A4}|MockDigiLockerAPI\\MockDigiLockerAPI.csproj|g:\\vikash\\development\\web api\\digilocker api\\digilockerapi\\mockdigilockerapi\\mockdigilockerapi\\middleware\\auditlogmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E18978F-9052-4EE5-B526-EF606509D4A4}|MockDigiLockerAPI\\MockDigiLockerAPI.csproj|solutionrelative:mockdigilockerapi\\middleware\\auditlogmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E18978F-9052-4EE5-B526-EF606509D4A4}|MockDigiLockerAPI\\MockDigiLockerAPI.csproj|g:\\vikash\\development\\web api\\digilocker api\\digilockerapi\\mockdigilockerapi\\mockdigilockerapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E18978F-9052-4EE5-B526-EF606509D4A4}|MockDigiLockerAPI\\MockDigiLockerAPI.csproj|solutionrelative:mockdigilockerapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E18978F-9052-4EE5-B526-EF606509D4A4}|MockDigiLockerAPI\\MockDigiLockerAPI.csproj|g:\\vikash\\development\\web api\\digilocker api\\digilockerapi\\mockdigilockerapi\\mockdigilockerapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7E18978F-9052-4EE5-B526-EF606509D4A4}|MockDigiLockerAPI\\MockDigiLockerAPI.csproj|solutionrelative:mockdigilockerapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E18978F-9052-4EE5-B526-EF606509D4A4}|MockDigiLockerAPI\\MockDigiLockerAPI.csproj|g:\\vikash\\development\\web api\\digilocker api\\digilockerapi\\mockdigilockerapi\\mockdigilockerapi\\dtos\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E18978F-9052-4EE5-B526-EF606509D4A4}|MockDigiLockerAPI\\MockDigiLockerAPI.csproj|solutionrelative:mockdigilockerapi\\dtos\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E18978F-9052-4EE5-B526-EF606509D4A4}|MockDigiLockerAPI\\MockDigiLockerAPI.csproj|g:\\vikash\\development\\web api\\digilocker api\\digilockerapi\\mockdigilockerapi\\mockdigilockerapi\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E18978F-9052-4EE5-B526-EF606509D4A4}|MockDigiLockerAPI\\MockDigiLockerAPI.csproj|solutionrelative:mockdigilockerapi\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E18978F-9052-4EE5-B526-EF606509D4A4}|MockDigiLockerAPI\\MockDigiLockerAPI.csproj|g:\\vikash\\development\\web api\\digilocker api\\digilockerapi\\mockdigilockerapi\\mockdigilockerapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E18978F-9052-4EE5-B526-EF606509D4A4}|MockDigiLockerAPI\\MockDigiLockerAPI.csproj|solutionrelative:mockdigilockerapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E18978F-9052-4EE5-B526-EF606509D4A4}|MockDigiLockerAPI\\MockDigiLockerAPI.csproj|g:\\vikash\\development\\web api\\digilocker api\\digilockerapi\\mockdigilockerapi\\mockdigilockerapi\\models\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E18978F-9052-4EE5-B526-EF606509D4A4}|MockDigiLockerAPI\\MockDigiLockerAPI.csproj|solutionrelative:mockdigilockerapi\\models\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E18978F-9052-4EE5-B526-EF606509D4A4}|MockDigiLockerAPI\\MockDigiLockerAPI.csproj|g:\\vikash\\development\\web api\\digilocker api\\digilockerapi\\mockdigilockerapi\\mockdigilockerapi\\models\\document.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E18978F-9052-4EE5-B526-EF606509D4A4}|MockDigiLockerAPI\\MockDigiLockerAPI.csproj|solutionrelative:mockdigilockerapi\\models\\document.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E18978F-9052-4EE5-B526-EF606509D4A4}|MockDigiLockerAPI\\MockDigiLockerAPI.csproj|g:\\vikash\\development\\web api\\digilocker api\\digilockerapi\\mockdigilockerapi\\mockdigilockerapi\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E18978F-9052-4EE5-B526-EF606509D4A4}|MockDigiLockerAPI\\MockDigiLockerAPI.csproj|solutionrelative:mockdigilockerapi\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E18978F-9052-4EE5-B526-EF606509D4A4}|MockDigiLockerAPI\\MockDigiLockerAPI.csproj|g:\\vikash\\development\\web api\\digilocker api\\digilockerapi\\mockdigilockerapi\\mockdigilockerapi\\mockdigilockerapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7E18978F-9052-4EE5-B526-EF606509D4A4}|MockDigiLockerAPI\\MockDigiLockerAPI.csproj|solutionrelative:mockdigilockerapi\\mockdigilockerapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E18978F-9052-4EE5-B526-EF606509D4A4}|MockDigiLockerAPI\\MockDigiLockerAPI.csproj|g:\\vikash\\development\\web api\\digilocker api\\digilockerapi\\mockdigilockerapi\\mockdigilockerapi\\mockdigilockerapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{7E18978F-9052-4EE5-B526-EF606509D4A4}|MockDigiLockerAPI\\MockDigiLockerAPI.csproj|solutionrelative:mockdigilockerapi\\mockdigilockerapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E18978F-9052-4EE5-B526-EF606509D4A4}|MockDigiLockerAPI\\MockDigiLockerAPI.csproj|g:\\vikash\\development\\web api\\digilocker api\\digilockerapi\\mockdigilockerapi\\mockdigilockerapi\\models\\apiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E18978F-9052-4EE5-B526-EF606509D4A4}|MockDigiLockerAPI\\MockDigiLockerAPI.csproj|solutionrelative:mockdigilockerapi\\models\\apiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DigiLockerService.cs",
+              "DocumentMoniker": "G:\\Vikash\\Development\\WEB API\\Digilocker API\\DigiLockerAPI\\MockDigiLockerAPI\\MockDigiLockerAPI\\Services\\DigiLockerService.cs",
+              "RelativeDocumentMoniker": "MockDigiLockerAPI\\Services\\DigiLockerService.cs",
+              "ToolTip": "G:\\Vikash\\Development\\WEB API\\Digilocker API\\DigiLockerAPI\\MockDigiLockerAPI\\MockDigiLockerAPI\\Services\\DigiLockerService.cs",
+              "RelativeToolTip": "MockDigiLockerAPI\\Services\\DigiLockerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T12:13:57.474Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ExceptionMiddleware.cs",
+              "DocumentMoniker": "G:\\Vikash\\Development\\WEB API\\Digilocker API\\DigiLockerAPI\\MockDigiLockerAPI\\MockDigiLockerAPI\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "MockDigiLockerAPI\\Middleware\\ExceptionMiddleware.cs",
+              "ToolTip": "G:\\Vikash\\Development\\WEB API\\Digilocker API\\DigiLockerAPI\\MockDigiLockerAPI\\MockDigiLockerAPI\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeToolTip": "MockDigiLockerAPI\\Middleware\\ExceptionMiddleware.cs",
+              "ViewState": "AgIAAAwAAACA//////8fwAMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T10:33:46.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "G:\\Vikash\\Development\\WEB API\\Digilocker API\\DigiLockerAPI\\MockDigiLockerAPI\\MockDigiLockerAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "MockDigiLockerAPI\\Controllers\\AuthController.cs",
+              "ToolTip": "G:\\Vikash\\Development\\WEB API\\Digilocker API\\DigiLockerAPI\\MockDigiLockerAPI\\MockDigiLockerAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "MockDigiLockerAPI\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAmwBIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T10:59:29.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "G:\\Vikash\\Development\\WEB API\\Digilocker API\\DigiLockerAPI\\MockDigiLockerAPI\\MockDigiLockerAPI\\Program.cs",
+              "RelativeDocumentMoniker": "MockDigiLockerAPI\\Program.cs",
+              "ToolTip": "G:\\Vikash\\Development\\WEB API\\Digilocker API\\DigiLockerAPI\\MockDigiLockerAPI\\MockDigiLockerAPI\\Program.cs",
+              "RelativeToolTip": "MockDigiLockerAPI\\Program.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAA4PUcAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T10:09:44.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DigiLockerController.cs",
+              "DocumentMoniker": "G:\\Vikash\\Development\\WEB API\\Digilocker API\\DigiLockerAPI\\MockDigiLockerAPI\\MockDigiLockerAPI\\Controllers\\DigiLockerController.cs",
+              "RelativeDocumentMoniker": "MockDigiLockerAPI\\Controllers\\DigiLockerController.cs",
+              "ToolTip": "G:\\Vikash\\Development\\WEB API\\Digilocker API\\DigiLockerAPI\\MockDigiLockerAPI\\MockDigiLockerAPI\\Controllers\\DigiLockerController.cs",
+              "RelativeToolTip": "MockDigiLockerAPI\\Controllers\\DigiLockerController.cs",
+              "ViewState": "AgIAAAkAAACAmZmZmZkdwBgAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T12:56:42.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IDigiLockerService.cs",
+              "DocumentMoniker": "G:\\Vikash\\Development\\WEB API\\Digilocker API\\DigiLockerAPI\\MockDigiLockerAPI\\MockDigiLockerAPI\\Interfaces\\IDigiLockerService.cs",
+              "RelativeDocumentMoniker": "MockDigiLockerAPI\\Interfaces\\IDigiLockerService.cs",
+              "ToolTip": "G:\\Vikash\\Development\\WEB API\\Digilocker API\\DigiLockerAPI\\MockDigiLockerAPI\\MockDigiLockerAPI\\Interfaces\\IDigiLockerService.cs",
+              "RelativeToolTip": "MockDigiLockerAPI\\Interfaces\\IDigiLockerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T12:22:01.609Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DocumentResponseDto.cs",
+              "DocumentMoniker": "G:\\Vikash\\Development\\WEB API\\Digilocker API\\DigiLockerAPI\\MockDigiLockerAPI\\MockDigiLockerAPI\\DTOs\\DocumentResponseDto.cs",
+              "RelativeDocumentMoniker": "MockDigiLockerAPI\\DTOs\\DocumentResponseDto.cs",
+              "ToolTip": "G:\\Vikash\\Development\\WEB API\\Digilocker API\\DigiLockerAPI\\MockDigiLockerAPI\\MockDigiLockerAPI\\DTOs\\DocumentResponseDto.cs",
+              "RelativeToolTip": "MockDigiLockerAPI\\DTOs\\DocumentResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T12:12:22.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "G:\\Vikash\\Development\\WEB API\\Digilocker API\\DigiLockerAPI\\MockDigiLockerAPI\\MockDigiLockerAPI\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "MockDigiLockerAPI\\Services\\AuthService.cs",
+              "ToolTip": "G:\\Vikash\\Development\\WEB API\\Digilocker API\\DigiLockerAPI\\MockDigiLockerAPI\\MockDigiLockerAPI\\Services\\AuthService.cs",
+              "RelativeToolTip": "MockDigiLockerAPI\\Services\\AuthService.cs",
+              "ViewState": "AgIAABYAAABYMTMzMzMjwCcAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T10:18:02.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuditLogMiddleware.cs",
+              "DocumentMoniker": "G:\\Vikash\\Development\\WEB API\\Digilocker API\\DigiLockerAPI\\MockDigiLockerAPI\\MockDigiLockerAPI\\Middleware\\AuditLogMiddleware.cs",
+              "RelativeDocumentMoniker": "MockDigiLockerAPI\\Middleware\\AuditLogMiddleware.cs",
+              "ToolTip": "G:\\Vikash\\Development\\WEB API\\Digilocker API\\DigiLockerAPI\\MockDigiLockerAPI\\MockDigiLockerAPI\\Middleware\\AuditLogMiddleware.cs",
+              "RelativeToolTip": "MockDigiLockerAPI\\Middleware\\AuditLogMiddleware.cs",
+              "ViewState": "AgIAAAsAAACAlZmZmZkdwBEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T13:34:55.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "G:\\Vikash\\Development\\WEB API\\Digilocker API\\DigiLockerAPI\\MockDigiLockerAPI\\MockDigiLockerAPI\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "MockDigiLockerAPI\\Interfaces\\IAuthService.cs",
+              "ToolTip": "G:\\Vikash\\Development\\WEB API\\Digilocker API\\DigiLockerAPI\\MockDigiLockerAPI\\MockDigiLockerAPI\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "MockDigiLockerAPI\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T10:58:01.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "G:\\Vikash\\Development\\WEB API\\Digilocker API\\DigiLockerAPI\\MockDigiLockerAPI\\MockDigiLockerAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "MockDigiLockerAPI\\appsettings.json",
+              "ToolTip": "G:\\Vikash\\Development\\WEB API\\Digilocker API\\DigiLockerAPI\\MockDigiLockerAPI\\MockDigiLockerAPI\\appsettings.json",
+              "RelativeToolTip": "MockDigiLockerAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-18T10:00:31.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LoginRequestDTO.cs",
+              "DocumentMoniker": "G:\\Vikash\\Development\\WEB API\\Digilocker API\\DigiLockerAPI\\MockDigiLockerAPI\\MockDigiLockerAPI\\DTOs\\LoginRequestDTO.cs",
+              "RelativeDocumentMoniker": "MockDigiLockerAPI\\DTOs\\LoginRequestDTO.cs",
+              "ToolTip": "G:\\Vikash\\Development\\WEB API\\Digilocker API\\DigiLockerAPI\\MockDigiLockerAPI\\MockDigiLockerAPI\\DTOs\\LoginRequestDTO.cs",
+              "RelativeToolTip": "MockDigiLockerAPI\\DTOs\\LoginRequestDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T10:16:37.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "G:\\Vikash\\Development\\WEB API\\Digilocker API\\DigiLockerAPI\\MockDigiLockerAPI\\MockDigiLockerAPI\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "MockDigiLockerAPI\\Data\\AppDbContext.cs",
+              "ToolTip": "G:\\Vikash\\Development\\WEB API\\Digilocker API\\DigiLockerAPI\\MockDigiLockerAPI\\MockDigiLockerAPI\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "MockDigiLockerAPI\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T10:07:51.76Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Document.cs",
+              "DocumentMoniker": "G:\\Vikash\\Development\\WEB API\\Digilocker API\\DigiLockerAPI\\MockDigiLockerAPI\\MockDigiLockerAPI\\Models\\Document.cs",
+              "RelativeDocumentMoniker": "MockDigiLockerAPI\\Models\\Document.cs",
+              "ToolTip": "G:\\Vikash\\Development\\WEB API\\Digilocker API\\DigiLockerAPI\\MockDigiLockerAPI\\MockDigiLockerAPI\\Models\\Document.cs",
+              "RelativeToolTip": "MockDigiLockerAPI\\Models\\Document.cs",
+              "ViewState": "AgIAAAUAAACAmJmZmZkdwAwAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T10:04:44.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Users.cs",
+              "DocumentMoniker": "G:\\Vikash\\Development\\WEB API\\Digilocker API\\DigiLockerAPI\\MockDigiLockerAPI\\MockDigiLockerAPI\\Models\\Users.cs",
+              "RelativeDocumentMoniker": "MockDigiLockerAPI\\Models\\Users.cs",
+              "ToolTip": "G:\\Vikash\\Development\\WEB API\\Digilocker API\\DigiLockerAPI\\MockDigiLockerAPI\\MockDigiLockerAPI\\Models\\Users.cs",
+              "RelativeToolTip": "MockDigiLockerAPI\\Models\\Users.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T10:04:08.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AuditLog.cs",
+              "DocumentMoniker": "G:\\Vikash\\Development\\WEB API\\Digilocker API\\DigiLockerAPI\\MockDigiLockerAPI\\MockDigiLockerAPI\\Models\\AuditLog.cs",
+              "RelativeDocumentMoniker": "MockDigiLockerAPI\\Models\\AuditLog.cs",
+              "ToolTip": "G:\\Vikash\\Development\\WEB API\\Digilocker API\\DigiLockerAPI\\MockDigiLockerAPI\\MockDigiLockerAPI\\Models\\AuditLog.cs",
+              "RelativeToolTip": "MockDigiLockerAPI\\Models\\AuditLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T10:05:43.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MockDigiLockerAPI.csproj",
+              "DocumentMoniker": "G:\\Vikash\\Development\\WEB API\\Digilocker API\\DigiLockerAPI\\MockDigiLockerAPI\\MockDigiLockerAPI\\MockDigiLockerAPI.csproj",
+              "RelativeDocumentMoniker": "MockDigiLockerAPI\\MockDigiLockerAPI.csproj",
+              "ToolTip": "G:\\Vikash\\Development\\WEB API\\Digilocker API\\DigiLockerAPI\\MockDigiLockerAPI\\MockDigiLockerAPI\\MockDigiLockerAPI.csproj",
+              "RelativeToolTip": "MockDigiLockerAPI\\MockDigiLockerAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-18T12:01:32.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MockDigiLockerAPI.http",
+              "DocumentMoniker": "G:\\Vikash\\Development\\WEB API\\Digilocker API\\DigiLockerAPI\\MockDigiLockerAPI\\MockDigiLockerAPI\\MockDigiLockerAPI.http",
+              "RelativeDocumentMoniker": "MockDigiLockerAPI\\MockDigiLockerAPI.http",
+              "ToolTip": "G:\\Vikash\\Development\\WEB API\\Digilocker API\\DigiLockerAPI\\MockDigiLockerAPI\\MockDigiLockerAPI\\MockDigiLockerAPI.http",
+              "RelativeToolTip": "MockDigiLockerAPI\\MockDigiLockerAPI.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-02-18T10:54:16.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ApiClient.cs",
+              "DocumentMoniker": "G:\\Vikash\\Development\\WEB API\\Digilocker API\\DigiLockerAPI\\MockDigiLockerAPI\\MockDigiLockerAPI\\Models\\ApiClient.cs",
+              "RelativeDocumentMoniker": "MockDigiLockerAPI\\Models\\ApiClient.cs",
+              "ToolTip": "G:\\Vikash\\Development\\WEB API\\Digilocker API\\DigiLockerAPI\\MockDigiLockerAPI\\MockDigiLockerAPI\\Models\\ApiClient.cs",
+              "RelativeToolTip": "MockDigiLockerAPI\\Models\\ApiClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T10:05:16.928Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
